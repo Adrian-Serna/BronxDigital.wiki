@@ -1,5 +1,7 @@
 # Pagina de seguimiento de Bugs
+
 **(X) Bug por solucionar**
+
 **(V) Bug Solucionado**
 ------------------------------------------------------------
 
